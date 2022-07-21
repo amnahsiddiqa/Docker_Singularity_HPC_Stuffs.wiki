@@ -63,3 +63,9 @@ The local volumes size
 And the cache
 
 ```docker system df ```
+
+
+
+
+Restart app 
+```killall Docker && open /Applications/Docker.app```
