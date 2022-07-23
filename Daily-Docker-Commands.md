@@ -68,4 +68,11 @@ And the cache
 
 
 Restart app 
-```killall Docker && open /Applications/Docker.app```
+```
+killall Docker && open /Applications/Docker.app
+#or 
+
+osascript -e 'quit app "Docker"'
+open -a Docker
+
+```
