@@ -107,3 +107,66 @@ For more information on how to get started, please visit:
 
 Step 3: Authenticate with GCP
 Open a terminal on your Mac and run the following command to authenticate with your GCP account:
+
+```
+(base) ➜  ~ cd google-cloud-sdk 
+(base) ➜  google-cloud-sdk gcloud init
+Welcome! This command will take you through the configuration of gcloud.
+
+Settings from your current configuration [default] are:
+compute:
+  region: us-central1
+  zone: us-central1-c
+core:
+  account: amnah.emory@gmail.com
+  disable_usage_reporting: 'True'
+  project: prime-sign-398402
+
+Pick configuration to use:
+ [1] Re-initialize this configuration [default] with new settings 
+ [2] Create a new configuration
+Please enter your numeric choice:  1
+
+Your current configuration has been set to: [default]
+
+You can skip diagnostics next time by using the following flag:
+  gcloud init --skip-diagnostics
+
+Network diagnostic detects and fixes local network connection issues.
+Checking network connection...done.                                                
+Reachability Check passed.
+Network diagnostic passed (1/1 checks passed).
+
+Choose the account you would like to use to perform operations for this 
+configuration:
+ [1] amnah.emory@gmail.com
+ [2] Log in with a new account
+Please enter your numeric choice:  1
+
+You are logged in as: [amnah.emory@gmail.com].
+
+Pick cloud project to use: 
+ [1] prime-sign-398402
+ [2] Enter a project ID
+ [3] Create a new project
+Please enter numeric choice or text value (must exactly match list item):  1
+
+Your current project has been set to: [prime-sign-398402].
+
+Do you want to configure a default Compute Region and Zone? (Y/n)?  n
+
+Your Google Cloud SDK is configured and ready to use!
+
+* Commands that require authentication will use amnah.emory@gmail.com by default
+* Commands will reference project `prime-sign-398402` by default
+Run `gcloud help config` to learn how to change individual settings
+
+This gcloud configuration is called [default]. You can create additional configurations if you work with multiple accounts and/or projects.
+Run `gcloud topic configurations` to learn more.
+
+Some things to try next:
+
+* Run `gcloud --help` to see the Cloud Platform services you can interact with. And run `gcloud help COMMAND` to get help on any gcloud command.
+* Run `gcloud topic --help` to learn about advanced features of the SDK like arg files and output formatting
+* Run `gcloud cheat-sheet` to see a roster of go-to `gcloud` commands.
+```
