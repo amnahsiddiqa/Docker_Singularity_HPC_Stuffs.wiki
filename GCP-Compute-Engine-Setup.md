@@ -170,3 +170,53 @@ Some things to try next:
 * Run `gcloud topic --help` to learn about advanced features of the SDK like arg files and output formatting
 * Run `gcloud cheat-sheet` to see a roster of go-to `gcloud` commands.
 ```
+
+testing if everything qqworks fine 
+```
+(base) ➜  google-cloud-sdk gcloud info
+Google Cloud SDK [445.0.0]
+
+Platform: [Mac OS X, arm] uname_result(system='Darwin', node='Amnahs-Laptop.home', release='22.1.0', version='Darwin Kernel Version 22.1.0: Sun Oct  9 20:15:09 PDT 2022; root:xnu-8792.41.9~2/RELEASE_ARM64_T6000', machine='arm64')
+Locale: ('en_US', 'UTF-8')
+Python Version: [3.9.6 (default, Oct 18 2022, 12:41:40)  [Clang 14.0.0 (clang-1400.0.29.202)]]
+Python Location: [/Library/Developer/CommandLineTools/usr/bin/python3]
+OpenSSL: [LibreSSL 2.8.3]
+Requests Version: [2.25.1]
+urllib3 Version: [1.26.9]
+Default CA certs file: [/Users/amnahsiddiqa/google-cloud-sdk/lib/third_party/certifi/cacert.pem]
+Site Packages: [Disabled]
+
+Installation Root: [/Users/amnahsiddiqa/google-cloud-sdk]
+Installed Components:
+  gsutil: [5.25]
+  core: [2023.09.01]
+  bq: [2.0.97]
+  gcloud-crc32c: [1.0.0]
+System PATH: [/Users/amnahsiddiqa/google-cloud-sdk/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/Library/TeX/texbin:/Users/amnahsiddiqa/opt/anaconda3/bin:/Users/amnahsiddiqa/opt/anaconda3/condabin]
+Python PATH: [/Users/amnahsiddiqa/google-cloud-sdk/lib/third_party:/Users/amnahsiddiqa/google-cloud-sdk/lib:/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python39.zip:/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9:/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/lib-dynload]
+Cloud SDK on PATH: [True]
+Kubectl on PATH: [/usr/local/bin/kubectl]
+
+Installation Properties: [/Users/amnahsiddiqa/google-cloud-sdk/properties]
+User Config Directory: [/Users/amnahsiddiqa/.config/gcloud]
+Active Configuration Name: [default]
+Active Configuration Path: [/Users/amnahsiddiqa/.config/gcloud/configurations/config_default]
+
+Account: [amnah.emory@gmail.com]
+Project: [prime-sign-398402]
+
+Current Properties:
+  [core]
+    account: [amnah.emory@gmail.com] (property file)
+    disable_usage_reporting: [True] (property file)
+    project: [prime-sign-398402] (property file)
+
+Logs Directory: [/Users/amnahsiddiqa/.config/gcloud/logs]
+Last Log File: [/Users/amnahsiddiqa/.config/gcloud/logs/2023.09.09/22.25.45.020856.log]
+
+git: [git version 2.37.1 (Apple Git-137.1)]
+ssh: [OpenSSH_9.0p1, LibreSSL 3.3.6]
+
+
+(base) ➜  google-cloud-sdk 
+```
