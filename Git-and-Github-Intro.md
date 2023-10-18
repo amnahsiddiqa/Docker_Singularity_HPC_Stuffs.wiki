@@ -29,6 +29,16 @@ mkdir projectname
 git clone <repo-url>
 ```
 
+
+## make changes 
+
+```
+git add . 
+git add filename.tsv
+git commit -m "analysis for figure1"
+git pull
+git push 
+```
 ## How do I revert from my current state to a snapshot made on a certain commit?
 
 
@@ -40,3 +50,11 @@ If you want to undo a commit and the all the changes made after that commit, you
 (base) ➜  test_demo2 git:(main) ✗ git commit -m "Revert to 3bbe6d4 "
 
 ```
+
+
+
+## add issues and  commits for better collaboration  
+
+- use the number of issue to close or fix the issue or get help
+- use issues to get help from somebody else 
+
