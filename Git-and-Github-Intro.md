@@ -39,10 +39,14 @@ git commit -m "analysis for figure1"
 git pull
 git push 
 ```
-## How do I revert from my current state to a snapshot made on a certain commit?
+## How do I go back from my current state to a snapshot made on a certain commit?
+there are two types of commands and you should be careful in making selection to any one of them based on their purpose. 
+`git revert and git reset` 
 
+- I will explain reset as a rewind call. so you make a call to back to a place in your whole branch timeline to a certain commit and everything (all the changes you made after that)will be gone from that point onwards.
 
-If you want to undo a commit and the all the changes made after that commit, you attach the --hard flag to your git reset command.
+- Git revert on the other hand  undoes changes made in a given commit, creating a commit which is reverse (well, reciprocal) of a given commit. 
+
 ```
 (base) ➜  test_demo2 git:(main) ✗ git reset 3bbe6d4 --hard
 #HEAD is now at `sha key of commit` Initial commit
