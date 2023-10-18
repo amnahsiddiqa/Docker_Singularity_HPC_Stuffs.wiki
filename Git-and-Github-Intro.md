@@ -65,3 +65,6 @@ there are two types of commands and you should be careful in making selection to
 - use the number of issue to close or fix the issue or get help
 - use issues to get help from somebody else 
 
+## A commit SHA (Secure Hash Algorithm) key:
+
+- Commonly referred to as a "commit hash" or "commit SHA-1," is a unique identifier for a specific commit in a version control system, such as Git. It's a cryptographic hash value that's generated from the contents of the commit and the commit's metadata. The commit SHA key is used to uniquely identify and reference a particular state or snapshot of a repository at a specific point in time.
