@@ -15,8 +15,10 @@ https://github.com/
 
 ## Configure Git 
 
+```
 git config --global user.name "amnahsiddiqa"
 git config --global user.email "amnahsiddiqa@gmail.com"
+```
 
 
 ## Clone it 
