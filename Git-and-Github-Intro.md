@@ -24,6 +24,9 @@ git clone <repo-url>
 ```
 git config --global user.name "amnahsiddiqa"
 git config --global user.email "amnahsiddiqa@gmail.com"
+
+# check your config worked or not 
+git config -l
 ```
 
 
