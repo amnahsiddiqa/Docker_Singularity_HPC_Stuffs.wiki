@@ -1,4 +1,4 @@
-## Step Git and Github 
+## Set up Git and Github 
 ### For Mac
 Use this command to download git 👉 `brew install git`
 `Git --version`
