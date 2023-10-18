@@ -29,3 +29,14 @@ mkdir projectname
 git clone <repo-url>
 ```
 
+## How do I revert from my current state to a snapshot made on a certain commit?
+
+
+If you want to undo a commit and the all the changes made after that commit, you attach the --hard flag to your git reset command.
+```
+(base) ➜  test_demo2 git:(main) ✗ git reset 3bbe6d4 --hard
+#HEAD is now at `sha key of commit` Initial commit
+(base) ➜  test_demo2 git:(main) ✗ git reset --soft "HEAD@{1}"
+(base) ➜  test_demo2 git:(main) ✗ git commit -m "Revert to 3bbe6d4 "
+
+```
