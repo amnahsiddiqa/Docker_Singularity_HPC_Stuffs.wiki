@@ -39,6 +39,9 @@ git commit -m "analysis for figure1"
 git pull
 git push 
 ```
+
+see more beginners tips [here](https://render.com/blog/git-organized-a-better-git-flow)
+ 
 ## How do I go back from my current state to a snapshot made on a certain commit?
 there are two types of commands and you should be careful in making selection to any one of them based on their purpose. 
 `git revert and git reset` 
