@@ -53,7 +53,7 @@ If you want to undo a commit and the all the changes made after that commit, you
 
 
 
-## add issues and  commits for better collaboration  
+## Add issues and  commits for better collaboration  
 
 - use the number of issue to close or fix the issue or get help
 - use issues to get help from somebody else 
